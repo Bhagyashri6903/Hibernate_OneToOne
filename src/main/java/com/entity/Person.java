@@ -11,11 +11,11 @@ public class Person {
 
     private String name;
 
-    @OneToOne(cascade = CascadeType.ALL)
+    @OneToOne
     @JoinColumn(name = "passport_id") 
     private Passport passport;
 
-    // Getters and Setters
+    
     public int getPersonId() {
         return personId;
     }
